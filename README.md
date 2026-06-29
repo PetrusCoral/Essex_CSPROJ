@@ -1,10 +1,6 @@
 README
 
-This repository contains code and data for an MSc dissertation titled Evaluating the Effectiveness of Large Language Model-Based Sentiment Analysis for A-Share Investment Decision-Making in China.
-
-The project studies whether large language models can improve sentiment analysis and trading performance in the Chinese stock market.
-
-The main research includes three parts. First, sentiment classification using multiple models including AliNLP, JD RoBERTa and Qwen-Plus. Second, evaluation of model performance against human labeled data. Third, construction of sentiment based trading strategies and backtesting.
+This repository contains code and data for an MSc dissertation in University of Essex Online.
 
 The repository contains two main folders. The data folder includes datasets and experimental outputs for RQ1 and RQ2. The script folder includes all code for data collection, sentiment analysis and trading strategy implementation.
 
