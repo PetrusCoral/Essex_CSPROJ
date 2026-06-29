@@ -1,0 +1,2 @@
+﻿sent_mode,backtest,n_days,mean_daily_diff,annualised_diff_approx,nw_lags,nw_se_hac,nw_t_stat,nw_p_value
+read,o2c,644,4.595881322288855e-05,0.011581620932167915,6,6.992735501467099e-05,0.6572365451724327,0.5110288305422701
